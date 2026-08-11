@@ -1,4 +1,5 @@
 
+
 基于 https://github.com/igor-kupczynski/notion-exporter 的workflow进行修改
 
 基于 https://github.com/LoneKingCode/notion-backup 的导出脚本进行修改
@@ -15,7 +16,7 @@
 ### 使用方法:
 
 ```shell
-python notion_backup.py -page YOUR_PAGE_ID -token YOUR_NOTION_TOKEN -file_token YOU_NOTION_FILE_TOKEN  -output OUTPUT_DIR_NAME
+python notion_backup.py -page YOUR_PAGE_ID -token YOUR_NOTION_TOKEN -file_token YOUR_NOTION_FILE_TOKEN  -output OUTPUT_DIR_NAME
 ```
 
 - page :  page id
